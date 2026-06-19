@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-check
+dist-login-check
+dist-dynamic-check
+dist-message-check
+dist-chat-dedupe-check
+dist-conversation-check
+.vite
+.env
+.env.local
+.DS_Store
+npm-debug.log*
+uploads
+backend/data/local-db.json
